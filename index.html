@@ -3,97 +3,346 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>Personal Portfolio Webpage</title>
-    <link rel="stylesheet" href="index.css">
-    <link href="https://fonts.googleapis.com/css?family=Roboto&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css?family=Raleway&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css?family=Open+Sans&display=swap" rel="stylesheet">
+    <title>Ryan Albert M. | Laravel, Filament & AppSheet Developer</title>
+    <meta name="description" content="Ryan Albert M. turns spreadsheets and manual work into simple apps your team will actually use: Laravel and Filament admin panels, internal systems and AppSheet apps. Based in the Philippines.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Ryan Albert M. | Laravel, Filament &amp; AppSheet Developer">
+    <meta property="og:description" content="I turn spreadsheets and manual work into simple apps your team will actually use: Laravel and Filament systems and AppSheet apps.">
+    <meta name="twitter:card" content="summary">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="index.css?v=5">
+    <link rel="icon" href="./img/logo.png">
+    <script src="./theme.js?v=5"></script>
 </head>
 <body>
-    <div class="header" id="header">
-        <div class="topnav" id="myTopNav">
-            <div>
-                <a href="#header" class="logo"><img src="./img/logo.png" alt="logo"></a>
-                <a class="icon" id="icon" onclick="displayMenu()"><i class="fas fa-bars"></i></a>
-                <a href="#contact">Contacts</a>
+    <header class="nav" id="top">
+        <div class="wrap nav-inner">
+            <a href="#top" class="brand"><img src="./img/logo.png" alt="">Ryan Albert M.</a>
+            <nav class="nav-links" id="nav-links">
+                <a href="#services">Services</a>
+                <a href="#work">Work</a>
                 <a href="#projects">Projects</a>
-                <a href="#skills">Skills</a>
+                <a href="#process">Process</a>
                 <a href="#about">About</a>
+                <a href="#experience">Experience</a>
+                <a href="#contact" class="nav-cta">Hire me</a>
+            </nav>
+            <div class="nav-tools">
+                <button type="button" class="theme-btn" id="theme-btn" aria-label="Switch theme"><i class="fas fa-moon"></i><i class="fas fa-sun"></i></button>
+                <button type="button" class="menu-btn" id="menu-btn" aria-label="Toggle menu" aria-expanded="false"><i class="fas fa-bars"></i></button>
             </div>
         </div>
-        <div>
-            <div class="hero-img">
-                <div class="hero">
-                    <div><a href="#about">Get to know me</a></div>
+    </header>
+
+    <main>
+        <!-- 1. HERO -->
+        <section class="hero">
+            <div class="wrap hero-inner">
+                <div class="hero-text">
+                    <p class="eyebrow"><span class="dot"></span>Laravel &middot; Filament &middot; AppSheet</p>
+                    <h1>Still running your business on <span class="strike">spreadsheets</span>? I build the <span class="mark">system</span> that replaces them.</h1>
+                    <p class="lead">
+                        Too many tabs, too much copy-paste, too many &ldquo;which version is this?&rdquo; moments.
+                        I turn the process you're juggling into one simple app, so your team knows what to do next and you can see what's happening at a glance.
+                    </p>
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" href="https://www.upwork.com/freelancers/~01a05d1ecd2861291c" target="_blank" rel="noopener">Work with me on Upwork <i class="fas fa-arrow-right"></i></a>
+                        <a class="btn btn-ghost" href="#work">See a real project</a>
+                    </div>
+                    <ul class="hero-meta">
+                        <li><i class="fas fa-location-dot"></i> Para&ntilde;aque, Philippines</li>
+                        <li><i class="fas fa-circle-check"></i> Upwork ID verified</li>
+                    </ul>
+                </div>
+                <div class="hero-photo">
+                    <img src="./img/me.jpg" alt="Ryan Albert M.">
+                    <div class="photo-badge">
+                        <span class="dot"></span>
+                        <div><strong>Latest build</strong><span>EMS at Ravago &middot; ~2,000 pieces of equipment</span></div>
+                    </div>
                 </div>
             </div>
-        </div>
-    </div>
-    <div class="container">
-        <section class="about" id="about">
-            <div class="left">
-                <img src="./img/me.jpg" alt="my pic">
+            <div class="wrap stats">
+                <div><strong>3</strong><span>real systems shown here, built for a company and a college</span></div>
+                <div><strong>~2,000</strong><span>pieces of equipment tracked in one system I built</span></div>
+                <div><strong>6</strong><span>modules in EMS, from work orders to a full audit log</span></div>
+                <div><strong>30+ hrs</strong><span>a week available for your project</span></div>
             </div>
-            <div class="right">
-                <div class="about-content">
-                    <p class="about-heading">ABOUT</p>
-                    <hr/>
+        </section>
+
+        <!-- 2. SERVICES -->
+        <section class="section" id="services">
+            <div class="wrap">
+                <p class="kicker">What I build</p>
+                <h2>Tell me what's slowing your team down. I'll build the fix.</h2>
+                <div class="cards">
+                    <article class="card">
+                        <i class="fas fa-table-cells"></i>
+                        <h3>AppSheet apps</h3>
+                        <p>Your team already lives in Google Sheets. I turn it into a real app with forms, approvals and dashboards, and set up the sheets like a proper database so nothing falls apart as you grow.</p>
+                    </article>
+                    <article class="card">
+                        <i class="fas fa-screwdriver-wrench"></i>
+                        <h3>Internal management systems</h3>
+                        <p>Equipment, maintenance, work orders: one place to track it all, shaped around how your team already works.</p>
+                    </article>
+                    <article class="card">
+                        <i class="fas fa-chart-line"></i>
+                        <h3>Admin dashboards &amp; reports</h3>
+                        <p>The numbers you need, ready when you log in. No more exporting and stitching spreadsheets together.</p>
+                    </article>
+                    <article class="card">
+                        <i class="fas fa-gears"></i>
+                        <h3>Process automation</h3>
+                        <p>Approvals, reminders, schedules and email alerts that run on their own, so nobody has to chase anybody.</p>
+                    </article>
+                    <article class="card">
+                        <i class="fas fa-user-shield"></i>
+                        <h3>Role-based access</h3>
+                        <p>Managers, staff and admins each see only what they need, and every change is on record.</p>
+                    </article>
+                    <article class="card card-accent">
+                        <i class="fas fa-paper-plane"></i>
+                        <h3>Not sure where to start?</h3>
+                        <p>Send me the spreadsheet or process you use today. I'll tell you how I'd turn it into a system.</p>
+                        <a href="#contact" class="link">Send it over <i class="fas fa-arrow-right"></i></a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. FEATURED WORK -->
+        <section class="section section-alt" id="work">
+            <div class="wrap">
+                <p class="kicker">Featured work</p>
+                <h2>EMS: one system to maintain and track ~2,000 pieces of equipment</h2>
+                <div class="case">
+                    <div class="case-main">
+                        <h3>The problem</h3>
+                        <p class="case-lead">
+                            <strong><a class="org-link" href="https://ravago.com.ph/" target="_blank" rel="noopener">Ravago Equipment Rentals Inc.</a></strong> manages about
+                            <strong>2,000 pieces of equipment</strong>. Every one needs repairs, scheduled maintenance and inspections,
+                            and the company needs to know when each one leaves the yard and comes back. That's a lot to keep straight.
+                        </p>
+                        <h3>What I built</h3>
+                        <ul class="checks">
+                            <li><strong>Work orders, start to finish:</strong> requests, approvals, technician assignments and reports. Email replies land in the right work order automatically, attachments included.</li>
+                            <li><strong>Maintenance that schedules itself:</strong> each equipment type has a schedule, and tasks with checklists appear when they're due.</li>
+                            <li><strong>RFID yard tracking:</strong> gate readers log every piece of equipment going out and coming back. The system turns those logs into trips, emails the team, and raises an alert if a reader goes quiet.</li>
+                            <li><strong>Eight user roles</strong> with Google sign-in. Everyone sees only their own screens and actions, and every change is recorded.</li>
+                            <li><strong>Safe data imports:</strong> imports show a preview first and only save when confirmed, backed by automated tests.</li>
+                            <li><strong>Runs on its own:</strong> background workers, scheduled jobs and live monitoring on an Ubuntu server.</li>
+                        </ul>
+                        <h3 class="case-result">The result</h3>
+                        <p>Work orders, maintenance, inspections and gate movements for about 2,000 pieces of equipment now live in one system, in production use at Ravago.</p>
+                    </div>
+                    <aside class="case-side">
+                        <div class="side-block">
+                            <h4>Company</h4>
+                            <p><a class="org-link" href="https://ravago.com.ph/" target="_blank" rel="noopener">Ravago Equipment Rentals Inc.</a></p>
+                        </div>
+                        <div class="side-block">
+                            <h4>My role</h4>
+                            <p>Full-stack Laravel developer</p>
+                        </div>
+                        <div class="side-block">
+                            <h4>Stack</h4>
+                            <div class="tags">
+                                <span>Laravel 12</span><span>Filament 5</span><span>PHP</span><span>MariaDB</span>
+                                <span>Queues</span><span>Scheduler</span><span>PHPUnit</span><span>Ubuntu</span>
+                            </div>
+                        </div>
+                        <div class="side-block">
+                            <h4>Connected to</h4>
+                            <div class="tags">
+                                <span>Google sign-in</span><span>Gmail</span><span>Google Sheets</span><span>RFID readers</span><span>Mobile inspection app</span>
+                            </div>
+                        </div>
+                        <div class="side-block">
+                            <h4>Modules</h4>
+                            <p>Six, from work-order approval to preventive maintenance, RFID yard tracking and a full audit log.</p>
+                        </div>
+                        <a class="btn btn-primary btn-block" href="https://github.com/ryan-ravago/EMMS" target="_blank" rel="noopener"><i class="fab fa-github"></i> View on GitHub</a>
+                    </aside>
+                </div>
+
+                <div class="flow" aria-label="How data flows through EMS">
+                    <div class="flow-col">
+                        <span class="flow-label">Comes in</span>
+                        <div class="flow-node">RFID gate readers</div>
+                        <div class="flow-node">Gmail replies</div>
+                        <div class="flow-node">Mobile inspection app</div>
+                    </div>
+                    <div class="flow-arrow"><i class="fas fa-arrow-right"></i></div>
+                    <div class="flow-col">
+                        <span class="flow-label">EMS</span>
+                        <div class="flow-node flow-core">Laravel 12 + Filament 5<small>work orders &middot; maintenance &middot; trips &middot; audit log</small></div>
+                    </div>
+                    <div class="flow-arrow"><i class="fas fa-arrow-right"></i></div>
+                    <div class="flow-col">
+                        <span class="flow-label">Goes out</span>
+                        <div class="flow-node">Email notifications</div>
+                        <div class="flow-node">Google Sheets sync</div>
+                        <div class="flow-node">Reader health alerts</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. MORE PROJECTS (rendered from projects.js) -->
+        <section class="section" id="projects">
+            <div class="wrap">
+                <p class="kicker">More projects</p>
+                <h2>Two more processes I moved off paper and spreadsheets</h2>
+                <div class="filters" id="project-filters" role="tablist" aria-label="Filter projects"></div>
+                <div class="project-grid" id="project-grid"></div>
+            </div>
+        </section>
+
+        <!-- 5. HOW I WORK -->
+        <section class="section section-alt" id="process">
+            <div class="wrap">
+                <p class="kicker">How I work</p>
+                <h2>From first chat to finished system, you always know what's next</h2>
+                <div class="cards cards-4">
+                    <article class="card">
+                        <i class="fas fa-comments"></i>
+                        <h3>1. Discovery call</h3>
+                        <p>We talk through how the work gets done today, where it gets stuck, and what &ldquo;done&rdquo; looks like for you.</p>
+                    </article>
+                    <article class="card">
+                        <i class="fas fa-file-signature"></i>
+                        <h3>2. Scope &amp; quote</h3>
+                        <p>You get a clear plan in plain English: what I'll build, in what order, and what it costs. No surprises later.</p>
+                    </article>
+                    <article class="card">
+                        <i class="fas fa-display"></i>
+                        <h3>3. Build with regular demos</h3>
+                        <p>You see working screens early and often, so we can adjust before anything is set in stone.</p>
+                    </article>
+                    <article class="card">
+                        <i class="fas fa-handshake"></i>
+                        <h3>4. Handover &amp; support</h3>
+                        <p>I walk you through the finished system and stay available for questions and fixes after launch.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. ABOUT -->
+        <section class="section" id="about">
+            <div class="wrap approach">
+                <div>
+                    <p class="kicker">About me</p>
+                    <h2>Hi, I'm Ryan. I listen first, then build.</h2>
                     <p>
-                        Hi, my name is Ryan Albert and I am a self-taught programmer with a Bachelor's degree in Information Technology. I am currently learning and developing my coding skills at Free Code Camp, an interactive learning web platform. Coding is one of the most that I love, I always push myself to learn the most every single day to achieve a result, to build projects, and to claim certificates. I am fast and easy learner, a patient one and I can also work under pressure.
+                        I started in IT in 2020 as a college instructor, teaching programming, web development and databases.
+                        Since 2024 I've been building business systems at Ravago Equipment Rentals, turning spreadsheet-heavy processes into apps the team actually uses.
+                    </p>
+                    <p>
+                        Before I write any code, I want to understand how your business really runs: the bottlenecks, the workarounds, the things that eat up your week.
+                        Then I build around that, so the software fits your team instead of the other way around.
                     </p>
                 </div>
+                <ul class="promise">
+                    <li><i class="fas fa-layer-group"></i><span>Clean systems that are easy to hand off and grow</span></li>
+                    <li><i class="fas fa-calendar-check"></i><span>Clear updates and realistic timelines</span></li>
+                    <li><i class="fas fa-language"></i><span>Plain English, no tech jargon</span></li>
+                    <li><i class="fas fa-handshake"></i><span>Your business problem, taken as seriously as you take it</span></li>
+                </ul>
             </div>
         </section>
-        <section class="skills" id="skills">
-            <div class="title"><p>Skills</p></div>
-            <div class="content">
-                <div><i class="fab fa-html5 fa-5x"></i><br/><span>HTML</div>
-                <div><i class="fab fa-css3-alt fa-5x"></i><br/><span>CSS</span></div>
-                <div><i class="fab fa-js fa-5x"></i><br/><span>JavaScript</span></div>
-                <div><i class="fab fa-sass fa-5x"></i><br/><span>Sass</span></div>
-                <div><i class="fab fa-react fa-5x"></i><br/><span>React JS</span></div>
-                <div><img src="./img/d3js.png" alt="D3.js icon"><br/><span>D3.js</span></div>
-                <div><i class="fab fa-node-js fa-5x"></i><br/><span>Node JS</span></div>
-                <div><img src="./img/Mongodb.png" alt="MongoDB icon"><br/><span>MongoDB JS</span></div>
-                <div><i class="fab fa-github fa-5x"></i><br/><span>Git & Github</span></div>
-            </div>
-        </section>
-        <section class="projects" id="projects">
-            <p>PROJECTS</p>
-            <div class="projects-thubmnail">
-                <div><a href="https://codepen.io/mryanalbert/full/XxmGVv"><img src="img/tribute_page.png" alt=""><br/><span>Tribute Page</span></a></div>
-                <div><a href="https://codepen.io/mryanalbert/full/aRmEQz"><img src="./img/survey_form.png" alt=""><br/><span>Survey Form</span></a></div>
-                <div><a href="https://codepen.io/mryanalbert/full/mzLjGG"><img src="./img/product_landing_page.png" alt=""><br/><span>Product Landing Page</span></a></div>
-                <div><a href="https://codepen.io/mryanalbert/full/VEBBJM"><img src="./img/technical_documentation_page.png" alt=""><br/><span>Technical Documentation Page</span></a></div>
-                <div><a href="https://mryanalbert.github.io/portfolio/"><img src="./img/portfolio_webpage.png" alt=""><br/><span>Portfolio Webpage</span></a></div>
-                <div><a href="https://codepen.io/mryanalbert/full/bzROBX"><img src="./img/random_quote_machine.png" alt=""><br/><span>Random Quote Machine</span></a></div>
-                <div><a href="https://codepen.io/mryanalbert/full/JwWQgK"><img src="./img/markdown_previewer.png" alt=""><br/><span>Markdown Previewer</span></a></div>
-                <div><a href="https://mryanalbert.github.io./drum-machine/"><img src="./img/drum_machine.png" alt=""><br/><span>Drum Machine</span></a></div>
-                <div><a href="https://mryanalbert.github.io./calculator/"><img src="./img/calculator.png" alt=""><br/><span>Calculator</span></a></div>
-                <div><a href="https://mryanalbert.github.io./pomodoro/"><img src="./img/pomodoro_clock.png" alt=""><br/><span>Pomodoro Clock</span></a></div>
-                <div><a href="https://codepen.io/mryanalbert/full/MxRzeO"><img src="./img/bar_chart.png" alt=""><br/><span>Bar Chart</span></a></div>
-                <div><a href="https://codepen.io/mryanalbert/full/eoBYRd"><img src="./img/scatterplot_graph.png" alt=""><br/><span>Scatterplot Graph</span></a></div>
-                <div><a href="https://timestamp-mrs.glitch.me/"><img src="img/time-stamp.png" alt=""><br/><span>Time Stamp</span></a></div>
-                <div><a href="https://request-header-parser-mrs.glitch.me/"><img src="./img/Reqheader.png" alt=""><br/><span>Request Header Parser</span></a></div>
-                <div><a href="https://url-shortener03.herokuapp.com/"><img src="./img/url-short.png" alt=""><br/><span>URL Shortener</span></a></div>
-                <div><a href="https://exercise-tracker04.herokuapp.com/"><img src="./img/exer-tracker.png" alt=""><br/><span>Exercise Tracker</span></a></div>
-                <div><a href="https://meta-data.glitch.me/"><img src="./img/filemetadata.png" alt=""><br/><span>File Metadata</span></a></div>
-            </div>
-        </section>
-        <section class="contact" id="contact">
-            <div>
-                <div>
-                    <a href="https://www.facebook.com/profile.php?id=100008149626501"><i class="fab fa-facebook-square fa-2x" title="facebook"></i></a>
-                    <a href="https://mail.google.com/mail/u/0/#inbox?compose=DmwnWrRttFvVcVXpRtXrRHTpwblzxmWnTPrPvKbqZhwDzLhlnVBFnMSgmtsBcHzkWfGrxlMcSSsL"><i class="fas fa-envelope fa-2x" title="Google Mail"></i></a>
+
+        <!-- 7. SKILLS -->
+        <section class="section section-alt" id="skills">
+            <div class="wrap">
+                <p class="kicker">Skills</p>
+                <h2>Tools I use to ship</h2>
+                <div class="skill-group skill-list">
+                    <div class="skill-row">
+                        <h3><i class="fas fa-server"></i> Backend</h3>
+                        <div class="tags"><span>Laravel</span><span>Filament PHP</span><span>PHP</span><span>MySQL</span><span>MariaDB</span><span>API integration</span></div>
+                    </div>
+                    <div class="skill-row">
+                        <h3><i class="fas fa-bolt"></i> Low-code &amp; automation</h3>
+                        <div class="tags"><span>AppSheet</span><span>Google Sheets</span><span>Google Workspace</span><span>Database design</span><span>Process automation</span></div>
+                    </div>
+                    <div class="skill-row">
+                        <h3><i class="fas fa-code"></i> Frontend</h3>
+                        <div class="tags"><span>JavaScript</span><span>HTML5</span><span>CSS3</span><span>Tailwind CSS</span><span>Bootstrap</span><span>jQuery</span></div>
+                    </div>
+                    <div class="skill-row">
+                        <h3><i class="fas fa-toolbox"></i> Other</h3>
+                        <div class="tags"><span>Git</span><span>WordPress</span><span>Adobe Photoshop</span></div>
+                    </div>
                 </div>
-                <h1>|</h1>
-                <div>&copy; Coded by Ryan Albert Masungsong</div>
             </div>
         </section>
-    </div>
-    <div class="top-btn" id="top-btn"><a href="#header"><i class="fas fa-angle-double-up fa-2x"></a></i></div>
-    <script src="https://kit.fontawesome.com/7c551fd7c7.js"></script>
-    <script src="./main.js"></script>
+
+        <!-- 8. EXPERIENCE -->
+        <section class="section" id="experience">
+            <div class="wrap">
+                <p class="kicker">Experience</p>
+                <h2>Where I've worked</h2>
+                <ol class="timeline">
+                    <li>
+                        <span class="when">Jun 2024 &ndash; Present</span>
+                        <h3>IT System Developer Associate</h3>
+                        <p class="where"><a class="org-link" href="https://ravago.com.ph/" target="_blank" rel="noopener">Ravago Equipment Rentals Inc.</a></p>
+                        <p>Turning spreadsheet-based processes into AppSheet and web apps. Built EMS and XC.</p>
+                    </li>
+                    <li>
+                        <span class="when">Aug 2020 &ndash; Jun 2024</span>
+                        <h3>IT Instructor</h3>
+                        <p class="where"><a class="org-link" href="https://www.siit.edu.ph/" target="_blank" rel="noopener">Siargao Island Institute of Technology</a></p>
+                        <p>Taught college programming, web development and databases. Built eBoto, the school's online student council voting system.</p>
+                    </li>
+                </ol>
+                <div class="extras">
+                    <div class="extra">
+                        <h3><i class="fas fa-certificate"></i> Certifications</h3>
+                        <p>TESDA Web Development NC III</p>
+                        <p>freeCodeCamp JavaScript Algorithms and Data Structures (2018)</p>
+                    </div>
+                    <div class="extra">
+                        <h3><i class="fas fa-language"></i> Languages</h3>
+                        <p>English (fluent) &middot; Cebuano (native) &middot; Tagalog (native)</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 9. CONTACT -->
+        <section class="section contact" id="contact">
+            <div class="wrap contact-inner">
+                <p class="kicker kicker-light">Let's talk</p>
+                <h2>Got a process stuck in spreadsheets? Let's fix it.</h2>
+                <p>Tell me how it works today. I'll reply with how I'd turn it into a system your team will actually use.</p>
+                <div class="hero-actions center">
+                    <a class="btn btn-light" href="https://www.upwork.com/freelancers/~01a05d1ecd2861291c" target="_blank" rel="noopener">Hire me on Upwork <i class="fas fa-arrow-right"></i></a>
+                    <a class="btn btn-outline-light" href="https://github.com/mryanalbert" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
+                </div>
+                <!-- Email and phone are decoded by main.js on click, so they never appear as plain text for scrapers. -->
+                <div class="hero-actions center contact-direct">
+                    <button type="button" class="btn btn-outline-light" data-contact="email"><i class="fas fa-envelope"></i> Show email</button>
+                    <button type="button" class="btn btn-outline-light" data-contact="phone"><i class="fas fa-phone"></i> Show phone</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="wrap">&copy; <span id="year">2026</span> Ryan Albert Masungsong &middot; Laravel, Filament &amp; AppSheet Developer</div>
+    </footer>
+
+    <a href="#top" class="top-btn" id="top-btn" aria-label="Back to top"><i class="fas fa-arrow-up"></i></a>
+
+    <script src="./projects.js?v=5"></script>
+    <script src="./main.js?v=5"></script>
 </body>
 </html>
