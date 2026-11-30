@@ -106,6 +106,8 @@ h1, h2, h3, h4 { font-family: var(--display); line-height: 1.15; letter-spacing:
     display: inline-flex; align-items: center; justify-content: center; gap: 10px;
     padding: 13px 22px; border-radius: 999px; font-weight: 600; font-size: .95rem;
     border: 1px solid transparent; transition: transform .15s, box-shadow .2s, background .15s, border-color .15s;
+    /* reset browser defaults when .btn is a <button> */
+    background: transparent; color: inherit; font-family: inherit; line-height: inherit; cursor: pointer;
 }
 .btn i { transition: transform .2s; }
 .btn:hover { transform: translateY(-2px); }
@@ -406,7 +408,7 @@ body { counter-reset: section; }
 @keyframes rise { from { opacity: 0; transform: translateY(14px); } }
 
 /* ---------- Contact ---------- */
-.contact { padding: 104px 0; }
+.contact { padding: 0 0 104px; }
 .contact-inner {
     position: relative; overflow: hidden; isolation: isolate; text-align: center;
     background: var(--ink); color: #fff; border-radius: 28px;
@@ -485,7 +487,8 @@ body { counter-reset: section; }
     .wrap { padding: 0 16px; }
     .hero { padding-top: 44px; }
     .photo-badge { left: -10px; bottom: 18px; }
-    .section, .contact { padding: 72px 0; }
+    .section { padding: 72px 0; }
+    .contact { padding: 0 0 72px; }
     .cards, .skill-groups, .extras { grid-template-columns: 1fr; }
     .project-grid { grid-template-columns: 1fr; }
     .project-featured .project-body { padding: 24px; }
