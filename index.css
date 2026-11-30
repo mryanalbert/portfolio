@@ -243,6 +243,8 @@ body { counter-reset: section; }
 .link:hover i { transform: translateX(3px); }
 
 /* ---------- Case study ---------- */
+.case-shot { border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); margin-bottom: 24px; }
+.project-img.case-shot img { aspect-ratio: auto; }
 .case { display: grid; grid-template-columns: 1.6fr 1fr; gap: 24px; align-items: start; }
 .case-main { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 36px; }
 .case-lead { font-size: 1.06rem; margin-bottom: 30px; padding-bottom: 28px; border-bottom: 1px solid var(--border); }
